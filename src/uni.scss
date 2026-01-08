@@ -1,0 +1,61 @@
+/* 云山掌灯主题 - 全局样式变量 */
+
+/* ===== 颜色系统 ===== */
+$color-primary: #3A3630;      // 云山墨棕
+$color-secondary: #8B7D6B;    // 掌灯茶褐
+$color-accent: #D4B98C;       // 鎏金点缀
+$color-success: #738B70;      // 竹青提示
+$color-danger: #946A6A;       // 烟红警示
+$color-bg: #F9F7F5;          // 月白底色
+
+$color-text-primary: #2C2C2C;
+$color-text-secondary: #777777;
+$color-text-tertiary: #999999;
+
+$color-border: #E8E6E3;
+$color-border-light: #F0EEEB;
+
+$color-white: #FFFFFF;
+$color-black: #000000;
+
+/* ===== 间距系统 (rpx) ===== */
+$spacing-xs: 8rpx;     // 4px -> 8rpx
+$spacing-sm: 16rpx;    // 8px -> 16rpx
+$spacing-md: 32rpx;    // 16px -> 32rpx
+$spacing-lg: 48rpx;    // 24px -> 48rpx
+$spacing-xl: 64rpx;    // 32px -> 64rpx
+$spacing-2xl: 80rpx;   // 40px -> 80rpx
+
+/* ===== 字体大小 (rpx) ===== */
+$font-xs: 20rpx;   // 10px
+$font-sm: 24rpx;   // 12px
+$font-md: 28rpx;   // 14px
+$font-lg: 32rpx;   // 16px
+$font-xl: 36rpx;   // 18px
+$font-2xl: 40rpx;  // 20px
+$font-3xl: 48rpx;  // 24px
+
+/* ===== 圆角 ===== */
+$border-radius: 24rpx;  // 12px -> 24rpx
+$border-radius-sm: 12rpx;
+$border-radius-lg: 32rpx;
+$border-radius-circle: 50%;
+
+/* ===== 阴影 ===== */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 8rpx 24rpx rgba(0, 0, 0, 0.08);
+
+/* ===== 过渡动画 ===== */
+$transition-fast: 0.15s;
+$transition-base: 0.3s;
+$transition-slow: 0.5s;
+
+/* ===== 层级 ===== */
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;

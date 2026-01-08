@@ -1,0 +1,253 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uv-(.*)": "@climblee/uv-ui/components/uv-$1/uv-$1.vue",
+      "^custom-tab-bar$": "@/components/custom-tab-bar/custom-tab-bar.vue",
+      "^image-uploader$": "@/components/image-uploader/image-uploader.vue",
+      "^order-card$": "@/components/order-card/order-card.vue",
+      "^star-rating$": "@/components/star-rating/star-rating.vue",
+      "^status-badge$": "@/components/status-badge/status-badge.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/service/service-center",
+      "style": {
+        "navigationBarTitleText": "掌灯私宴",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/home/workbench",
+      "style": {
+        "navigationBarTitleText": "工作台",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/auth/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/auth/role-select",
+      "style": {
+        "navigationBarTitleText": "选择角色"
+      }
+    },
+    {
+      "path": "pages/auth/real-name",
+      "style": {
+        "navigationBarTitleText": "实名认证"
+      }
+    },
+    {
+      "path": "pages/auth/profile-form",
+      "style": {
+        "navigationBarTitleText": "完善资料"
+      }
+    },
+
+    {
+      "path": "pages/profile/personal-center",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/webview/webview",
+      "style": {
+        "navigationBarTitleText": "加载中..."
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "subPackages/order",
+      "pages": [
+        {
+          "path": "order-list",
+          "style": {
+            "navigationBarTitleText": "订单中心",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "order-detail",
+          "style": {
+            "navigationBarTitleText": "订单详情"
+          }
+        }
+      ]
+    },
+    {
+      "root": "subPackages/service",
+      "pages": [
+        {
+          "path": "chef-advantages",
+          "style": {
+            "navigationBarTitleText": "厨师入驻"
+          }
+        },
+        {
+          "path": "server-advantages",
+          "style": {
+            "navigationBarTitleText": "服务员入驻"
+          }
+        },
+        {
+          "path": "trial-application",
+          "style": {
+            "navigationBarTitleText": "试菜申请"
+          }
+        },
+        {
+          "path": "platform-intro",
+          "style": {
+            "navigationBarTitleText": "平台介绍"
+          }
+        },
+        {
+          "path": "help-center",
+          "style": {
+            "navigationBarTitleText": "帮助中心"
+          }
+        }
+      ]
+    },
+    {
+      "root": "subPackages/profile",
+      "pages": [
+        {
+          "path": "edit-profile",
+          "style": {
+            "navigationBarTitleText": "编辑资料"
+          }
+        },
+        {
+          "path": "level-info",
+          "style": {
+            "navigationBarTitleText": "等级信息"
+          }
+        },
+        {
+          "path": "wallet",
+          "style": {
+            "navigationBarTitleText": "我的钱包"
+          }
+        },
+        {
+          "path": "income-detail",
+          "style": {
+            "navigationBarTitleText": "收入详情"
+          }
+        },
+        {
+          "path": "settings",
+          "style": {
+            "navigationBarTitleText": "设置"
+          }
+        },
+        {
+          "path": "bank-card-list",
+          "style": {
+            "navigationBarTitleText": "银行卡管理"
+          }
+        },
+        {
+          "path": "bank-card-add",
+          "style": {
+            "navigationBarTitleText": "添加银行卡"
+          }
+        },
+        {
+          "path": "withdraw",
+          "style": {
+            "navigationBarTitleText": "提现"
+          }
+        }
+      ]
+    },
+    {
+      "root": "subPackages/message",
+      "pages": [
+        {
+          "path": "message-center",
+          "style": {
+            "navigationBarTitleText": "消息中心",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "message-detail",
+          "style": {
+            "navigationBarTitleText": "消息详情"
+          }
+        },
+        {
+          "path": "message-settings",
+          "style": {
+            "navigationBarTitleText": "消息设置"
+          }
+        }
+      ]
+    },
+    {
+      "root": "subPackages/invite",
+      "pages": [
+        {
+          "path": "invite-center",
+          "style": {
+            "navigationBarTitleText": "邀请中心",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "invite-share",
+          "style": {
+            "navigationBarTitleText": "邀请好友"
+          }
+        }
+      ]
+    }
+  ],
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#3A3630",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "height": "50px",
+    "list": [
+      {
+        "pagePath": "pages/home/workbench",
+        "iconPath": "static/tabbar/workbench.png",
+        "selectedIconPath": "static/tabbar/workbench-active.png",
+        "text": "工作台"
+      },
+      {
+        "pagePath": "pages/service/service-center",
+        "iconPath": "static/tabbar/service.png",
+        "selectedIconPath": "static/tabbar/service-active.png",
+        "text": "掌灯私宴"
+      },
+      {
+        "pagePath": "pages/profile/personal-center",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile-active.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "掌灯私宴",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F9F7F5",
+    "backgroundColorTop": "#F9F7F5",
+    "backgroundColorBottom": "#F9F7F5"
+  }
+}

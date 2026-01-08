@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(pnpm dev:mp-weixin:*)",
+      "Bash(dir:*)",
+      "Bash(curl:*)",
+      "Bash(npx vue-tsc:*)",
+      "Bash(pnpm add:*)",
+      "Bash(cat:*)",
+      "Bash(ls -la \"c:\\\\Users\\\\DELL\\\\Desktop\\\\zhd-ops-app\\\\src\\\\api\"\" 2>/dev/null || dir \"c:UsersDELLDesktopzhd-ops-appsrcapi\"\")",
+      "Bash(ls -la \"c:\\\\Users\\\\DELL\\\\Desktop\\\\zhd-ops-app\\\\pages\\\\auth\"\" 2>/dev/null || echo \"Directory not found \")"
+    ]
+  }
+}
